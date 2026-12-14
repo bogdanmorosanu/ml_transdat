@@ -58,3 +58,7 @@ tmp/
 
 # Reference PDFs / external articles
 articles/
+
+# Private correspondence / outreach drafts (kept local, excluded from git)
+reports/author_brief_avramiuc/
+reports/peer_review_andrei/

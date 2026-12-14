@@ -1,0 +1,7 @@
+scheme,continuity,cubic_x3_max_err_norm,onshore_east_mean_ppm,onshore_east_p95_ppm,onshore_east_max_ppm,onshore_north_mean_ppm,onshore_north_p95_ppm,onshore_north_max_ppm,interior_max_diff_vs_td_rms_mm,interior_max_diff_vs_td_max_mm
+TransDatRO,C0 (slope breaks),0.19245,18.81,41.06,71.04,18.27,40.79,79.1,0.0,0.0
+Bilinear,C0 (slope breaks),0.3849,15.22,32.8,65.01,15.32,35.13,62.16,18.24,77.32
+Catmull-Rom,C1,0.096225,0.0,0.0,0.0,0.0,0.0,0.0,14.28,57.37
+PCHIP,C1,0.125,0.0,0.0,0.0,0.0,0.0,0.0,20.08,91.48
+Akima,C1,0.096225,0.0,0.0,0.0,0.0,0.0,0.0,17.21,64.88
+Natural Spline,C2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,13.11,49.52
